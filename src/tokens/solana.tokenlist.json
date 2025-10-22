@@ -184615,6 +184615,22 @@
       "tags": [
         "social-token"
       ]
+    },
+    {
+      "chainId": 101,
+      "address": "3pbqzvc2r6nyZaSB9DJEgR5uYM4UnKqqNowHjveNb1WA",
+      "symbol": "ROKSY",
+      "name": "ROKSY",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/3pbqzvc2r6nyZaSB9DJEgR5uYM4UnKqqNowHjveNb1WA/logo.png",
+      "tags": [
+        "meme-token"
+      ],
+      "extensions": {
+        "instagram": "https://www.instagram.com/roksy.token",
+        "twitter": "https://x.com/roksytoken",
+        "website": "https://www.roksy.org"
+      }
     }
   ],
   "version": {
